@@ -41,7 +41,7 @@ All faculty, post-docs, and doctoral students are invited to audit this course a
 
 
 ## Reading and discussion group
-- Time: 14:15-15:15, Wednesdays in even weeks
+- Time: 14:30-15:30, Wednesdays in even weeks
 - Location: *SR C, Manor Road Building*.
 - There will be coffee and pastries!
 - For those who cannot make in person, please join via [Zoom](https://zoom.us/j/93581620384).  
