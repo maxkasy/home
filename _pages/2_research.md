@@ -6,8 +6,17 @@ permalink: /research/
 
 <div class="notice--info">
   <div style="display: flex; gap: 20px; align-items: flex-start; flex-wrap: wrap;">
-    <figure style="width: 30%; min-width: 80px; max-width: 120px; margin: 0;">
-      <img src="/home/files/other/meansofprediction_cover.jpg">
+    <figure style="flex: 0 0 100px; margin: 0;">
+      <img src="/home/files/other/meansofprediction_cover.jpg"
+           style="display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover;">
+    </figure>
+    <figure style="flex: 0 0 100px; margin: 0;">
+      <img src="/home/files/other/meansofprediction_german_cover.jpg"
+           style="display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover;">
+    </figure>
+    <figure style="flex: 0 0 100px; margin: 0;">
+      <img src="/home/files/other/meansofprediction_korean_cover.jpg"
+           style="display: block; width: 100%; aspect-ratio: 2 / 3; object-fit: cover;">
     </figure>
     <div style="flex: 1; min-width: 200px;">
       <p><strong>The Means of Prediction: How AI Really Works (and Who Benefits)</strong><br>
@@ -16,6 +25,7 @@ permalink: /research/
         <a href="https://press.uchicago.edu/ucp/books/book/chicago/M/bo255887145.html" class="btn btn--inverse">Order</a>
         <a href="https://www.audible.co.uk/pd/B0GL99H5JK" class="btn btn--inverse">Audiobook</a>
         <a href="https://www.suhrkamp.de/buch/maximilian-kasy-die-mittel-der-praediktion-t-9783518588567" class="btn btn--inverse">German edition</a>
+        <a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=409123391" class="btn btn--inverse">Korean edition</a>
         <a href="/home/presentations/bookreviews" class="btn btn--inverse">Reviews &amp; media</a>
       </p>
     </div>
