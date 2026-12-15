@@ -88,6 +88,7 @@ permalink: /research/
   (joint with Nicolò Cesa-Bianchi and Roberto Colomboni)  
   *Econometrica, 2025*  
   Manuscript: [adaptive_social_welfare.pdf](/home/files/papers/adaptive_social_welfare.pdf)  
+  Amendment: [adaptive_welfare_correction.pdf](/home/files/papers/adaptive_welfare_correction.pdf)  
 
 **The political economy of AI: Towards democratic control of the means of prediction**  
   *Handbook on Algorithmic Governance and the Law, 2025*  
