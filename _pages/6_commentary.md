@@ -11,7 +11,7 @@ For current posts, follow me on [Bluesky](https://bsky.app/profile/maxkasy.bsky.
 
 ## Op-eds and essays
 
-### AI, data, and the means of prediction
+### AI and the means of prediction
 
 - [How A.I. Can Use Your Personal Data to Hurt Your Neighbor](https://www.nytimes.com/2025/11/02/opinion/ai-privacy.html), *New York Times*, November 2025
 - [Individual property rights or collective democratic governance? Privacy in the age of AI](/home/files/papers/Privacy_society_commentary.pdf), *Society for Privacy and Confidentiality Research*, July 2026
@@ -21,7 +21,7 @@ For current posts, follow me on [Bluesky](https://bsky.app/profile/maxkasy.bsky.
 - The politics of machine learning, [Part I](https://phenomenalworld.org/digital-ethics/politics-of-machine-learning) and [Part II](https://phenomenalworld.org/digital-ethics/politics-of-machine-learning-ii), *Phenomenal World*, June–July 2019
 - [No data in the void: Values and distributional conflicts in empirical policy research and artificial intelligence](/home/files/papers/efip_valuesanddata_kasy.pdf), *Economics For Inclusive Prosperity*, August 2019
 
-### Social policy: basic income and job guarantees
+### Basic income and job guarantees
 
 - [Welfare for the 21st century: Basic income and job guarantee policies](/home/files/papers/Efip_brief_JG_and_UBI.pdf), *EfIP policy brief*, February 2026 (with Lukas Lehner)
 - [Welfare for the 21st century](https://www.ox.ac.uk/news/2025-07-04-expert-comment-welfare-21st-century), *University of Oxford expert comment*, July 2025
@@ -29,7 +29,7 @@ For current posts, follow me on [Bluesky](https://bsky.app/profile/maxkasy.bsky.
 - [The case for an unconditional safety net](http://web.archive.org/web/20260103132248/https://www.phenomenalworld.org/analysis/the-case-for-an-unconditional-safety-net/), *Phenomenal World*, February 2019; also as a [guest blog on US-BIG](https://usbig.net/guest-blog-the-case-for-an-unconditional-safety-net/)
 - [Why a Universal Basic Income Is Better Than Subsidies of Low-Wage Work](http://filesforprogress.org/pdfs/UBI_EITC_Kasy_DFP_Working_Paper.pdf), *Data for Progress* working paper, November 2018
 
-### Statistics, evidence, and the politics of research
+### Statistics and politics
 
 - [Adaptive experiments for policy research](https://voxdev.org/topic/methods-measurement/adaptive-experiments-policy-research), *VoxDev*, January 2021 (with Anja Sautmann); also on the [GlobalDev Blog](https://www.globaldev.blog/blog/adaptive-experiments-policy-research), November 2020
 - Experiments for policy choice, *Phenomenal World* (no longer online), March 2019
@@ -58,7 +58,7 @@ German-language interviews are listed [below](#auf-deutsch).
 
 ## Media coverage of my research
 
-### The Means of Prediction: How AI Really Works (And Who Benefits) (2025)
+### The Means of Prediction
 
 More details on the [book coverage page](/home/presentations/bookreviews).
 
@@ -93,7 +93,7 @@ More details on the [book coverage page](/home/presentations/bookreviews).
 
 - [Why Big Tech's Abuse of Artificial Intelligence Doesn't Need to Be Inevitable](https://lithub.com/why-big-techs-abuse-of-artificial-intelligence-doesnt-need-to-be-inevitable/), *Literary Hub*, November 2025
 
-### Employing the unemployed of Marienthal: Evaluation of a guaranteed job program (2020–2026)
+### Employing the unemployed of Marienthal
 
 More details on the [project page](/home/Marienthal/).
 
@@ -110,7 +110,7 @@ More details on the [project page](/home/Marienthal/).
 - [Ein garantierter Job für alle Arbeitslosen: AMS testet in Marienthal neues Konzept](https://apps.derstandard.at/privacywall/story/2000121172201/ein-garantierter-job-fuer-alle-arbeitslose-ams-testet-in-marienthal), *Der Standard*, October 2020
 - [Die Langzeitarbeitslosen von Marienthal: AMS startet Modellprojekt](https://kurier.at/chronik/niederoesterreich/die-langzeitarbeitslosen-von-marienthal-ams-startet-modellprojekt/401072784), *Kurier*, October 2020
 
-### Pilotprojekt Grundeinkommen: Basic income and labor supply (2025)
+### Pilot project basic income
 
 More details on the [project page](/home/basic_income_pilot/).
 
