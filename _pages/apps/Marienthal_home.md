@@ -58,6 +58,10 @@ The following dashboard summarizes the study design and initial findings.
 
 ### Media coverage {#media-coverage}  
 
+[Korean public TV (documentary, 2026)](https://www.youtube.com/watch?v=qK6HAag1q6U)  
+[profil (2025)](https://www.profil.at/oesterreich/wie-guenstig-eine-jobgarantie-ist-und-warum-oesterreich-sie-sich-spart/403069222)  
+[INET Oxford: Austrian government commits €50 million for job guarantee rollout (2025)](https://www.inet.ox.ac.uk/news/austrian-government-commits-50-million-to-rollout-job-guarantee-scheme-in-budget)  
+[Deutschlandfunk (3-part radio series, 2024)](https://www.deutschlandfunk.de/neues-experiment-die-nicht-mehr-arbeitslosen-von-marienthal-teil-1-dlf-a61d37ec-100.html)  
 [Die Zeit](https://www.zeit.de/2021/33/jobgarantie-langzeitarbeitslose-experiment-gramatneusiedl-oesterreich-arbeitslosigkeit)  
 [Business Insider](https://www.businessinsider.com/austria-worlds-first-universal-jobs-guarantee-experiment-2020-11)  
 [CNN](https://www.cnn.com/2020/11/23/economy/universal-basic-income-europe-pandemic/index.html)  
