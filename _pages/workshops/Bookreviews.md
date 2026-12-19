@@ -1,5 +1,5 @@
 ---
-title: Reviews and media coverage
+title: The Means of Prediction: Media coverage
 permalink: /presentations/bookreviews
 ---
 
