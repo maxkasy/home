@@ -38,7 +38,7 @@ Menschen und Maschinen](https://alexander-spermann.de/wp-content/uploads/2025/11
 - [Full list of book talks](/home/presentations/booktalks)
 
 ## Podcasts and Radio
-- Economics for Inclusive Prosperity: [Not Inevitable: Democratizing power over AI](https://podcasts.apple.com/us/podcast/not-inevitable-democratizing-power-over-ai-for-public/id1869070441?i=1000751551075)  
+- Economics for Inclusive Prosperity: [Not Inevitable: How to democratize power and control over AI away from the tech titans](https://inclusive-prosperity.simplecast.com/episodes/not-inevitable-how-to-democratize-power-and-control-over-ai-away-from-the-tech-titans) ([Apple Podcasts](https://podcasts.apple.com/us/podcast/not-inevitable-democratizing-power-over-ai-for-public/id1869070441?i=1000751551075))  
 - Deutschlandfunk: Sein und Streit [KI-Apokalypse – ausgebüxte Maschinen oder Milliardäre?](https://www.deutschlandfunkkultur.de/ki-apokalypse-als-ablenkungsmanoever-100.html)
 - Deutschlandfunk: [Buchkritik: „Die Mittel der Prädiktion“](https://www.deutschlandfunkkultur.de/buchkritik-die-mittel-der-praediktion-von-maximilian-kasy-100.html)  
 - Ö1 Morgenjournal: [EU-Finanzminister beraten über Künstliche Intelligenz](https://oe1.orf.at/player/20260919/844754/1789794788000)
