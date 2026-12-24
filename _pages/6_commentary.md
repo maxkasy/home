@@ -1,13 +1,15 @@
 ---
 title: Commentary
 permalink: /commentary/
-toc: true
-toc_label: "Contents"
-toc_sticky: true
 ---
 
 Op-eds, essays, policy briefs, interviews, and media coverage.  
 For current posts, follow me on [Bluesky](https://bsky.app/profile/maxkasy.bsky.social).
+
+- [Op-eds and essays](#op-eds-and-essays)
+- [Interviews, podcasts, and recorded talks](#interviews-podcasts-and-recorded-talks)
+- [Media coverage of my research](#media-coverage-of-my-research)
+- [Auf Deutsch](#auf-deutsch)
 
 ## Op-eds and essays
 
