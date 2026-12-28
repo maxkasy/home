@@ -134,6 +134,7 @@ More details on the [project page](/home/basic_income_pilot/).
 
 ### Interviews, Podcasts und Radio
 
+- [KI strukturiert unseren Zugang zur Realität](https://www.derstandard.at/story/3000000351168/oxford-oekonom-kasy-ki-strukturiert-unseren-zugang-zur-realitaet), *Der Standard*, December 2026
 - [KI-Apokalypse – ausgebüxte Maschinen oder Milliardäre?](https://www.deutschlandfunkkultur.de/ki-apokalypse-als-ablenkungsmanoever-100.html), *Deutschlandfunk Kultur, Sein und Streit*, December 2026
 - [Buchkritik: „Die Mittel der Prädiktion“](https://www.deutschlandfunkkultur.de/buchkritik-die-mittel-der-praediktion-von-maximilian-kasy-100.html), *Deutschlandfunk Kultur*, October 2026
 - [Wir automatisieren uns gegenseitig weg](https://www.sueddeutsche.de/kultur/maximilian-kasy-interview-ki-angst-die-mittel-der-praediktion-li.3529410), *Süddeutsche Zeitung*, October 2026

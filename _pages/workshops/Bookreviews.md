@@ -19,6 +19,7 @@ permalink: /presentations/bookreviews
 - Die Presse (German version): [Wie KI Ihre persönlichen Daten nutzen kann, um Ihren Nachbarn zu schaden](https://www.diepresse.com/26721984/wie-ki-ihre-persoenlichen-daten-nutzen-kann-um-ihren-nachbarn-zu)
 
 ## Interviews
+- Der Standard: [KI strukturiert unseren Zugang zur Realität](https://www.derstandard.at/story/3000000351168/oxford-oekonom-kasy-ki-strukturiert-unseren-zugang-zur-realitaet)
 - Süddeutsche Zeitung: [Wir automatisieren uns gegenseitig weg](https://www.sueddeutsche.de/kultur/maximilian-kasy-interview-ki-angst-die-mittel-der-praediktion-li.3529410)  
 - Frankfurter Allgemeine Zeitung: [Die entscheidende Frage der KI lautet: Wer entscheidet, was optimiert wird?](https://www.faz.net/aktuell/wirtschaft/unternehmen/oekonom-max-kasy-die-entscheidende-frage-der-ki-lautet-wer-entscheidet-was-optimiert-wird-accg-201122452.html)  
   [PDF version](/home/files/other/FAZ_Interview_Kasy.pdf)
