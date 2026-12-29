@@ -53,7 +53,7 @@ Topic: **Open-weight models, post-training, and the political economy of AI**
 - W2 Policy gradients and reward models.  
   [Reinforcement Learning: Theory and Algorithms](https://rltheorybook.github.io/rltheorybook_ABJKS.pdf), chapter 9 (Policy gradient methods and non-convex optimization)  
   [Reinforcement Learning from Human Feedback](https://rlhfbook.com/), chapters 5 ([Reward modeling](https://rlhfbook.com/c/05-reward-models)) and 6 ([Reinforcement learning](https://rlhfbook.com/c/06-policy-gradients))  
-  Presenter: TBA  
+  Presenter: Maximilian Kasy [Slides](/home/files/other/ML_Econ_Oxford/policy_gradient_slides.pdf)  
 - W4 The statistics of distillation.  
   [A Statistical Perspective on Distillation](https://proceedings.mlr.press/v139/menon21a/menon21a.pdf)  
   [Knowledge Distillation as Semiparametric Inference](https://arxiv.org/pdf/2104.09732)  
