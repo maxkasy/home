@@ -61,7 +61,7 @@ Topic: **Open-weight models, post-training, and the political economy of AI**
 - W6 Market structure of AI.  
   [The Emerging Market for Intelligence: How Firms Buy and Sell AI](https://pubs.aeaweb.org/doi/pdfplus/10.1257/jep.20261506)  
   [Concentrating Intelligence: Scaling and Market Structure in Artificial Intelligence](https://ineteconomics.org/uploads/papers/WP_228-Korinek-and-Vipra.pdf)  
-  Presenter: TBA  
+  Presenter: Demosthenes Kollias    
 - W8 Openness, power, and social choice.  
   [Why 'open' AI systems are actually closed, and why this matters](https://www.nature.com/articles/s41586-024-08141-1) ([preprint](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4543807))  
   [Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback](https://arxiv.org/pdf/2404.10271)  
